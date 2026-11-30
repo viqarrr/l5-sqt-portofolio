@@ -1,0 +1,176 @@
+{
+  "TC037_Baseline": {
+    "totalRequests": 288,
+    "successes": 288,
+    "businessRejections": 0,
+    "unexpectedErrors": 0,
+    "unexpectedErrorRatePct": 0,
+    "throughputRps": 28.8,
+    "avgMs": 69.69,
+    "medianMs": 77.57,
+    "p90Ms": 110.56,
+    "p95Ms": 133.74,
+    "invariantsPass": true,
+    "memSnapshots": [
+      {
+        "freeMemMb": 1466,
+        "loadAvg1m": 0
+      },
+      {
+        "freeMemMb": 1465,
+        "loadAvg1m": 0
+      },
+      {
+        "freeMemMb": 1450,
+        "loadAvg1m": 0
+      },
+      {
+        "freeMemMb": 1417,
+        "loadAvg1m": 0
+      },
+      {
+        "freeMemMb": 1414,
+        "loadAvg1m": 0
+      }
+    ]
+  },
+  "TC038_Load": {
+    "totalRequests": 1260,
+    "successes": 780,
+    "businessRejections": 480,
+    "unexpectedErrors": 0,
+    "unexpectedErrorRatePct": 0,
+    "throughputRps": 84,
+    "avgMs": 180.7,
+    "medianMs": 58.98,
+    "p90Ms": 621.13,
+    "p95Ms": 723.36,
+    "invariantsPass": true,
+    "memSnapshots": [
+      {
+        "freeMemMb": 1383,
+        "loadAvg1m": 0
+      },
+      {
+        "freeMemMb": 1385,
+        "loadAvg1m": 0
+      },
+      {
+        "freeMemMb": 1374,
+        "loadAvg1m": 0
+      },
+      {
+        "freeMemMb": 1368,
+        "loadAvg1m": 0
+      },
+      {
+        "freeMemMb": 1354,
+        "loadAvg1m": 0
+      },
+      {
+        "freeMemMb": 1324,
+        "loadAvg1m": 0
+      },
+      {
+        "freeMemMb": 1285,
+        "loadAvg1m": 0
+      }
+    ]
+  },
+  "TC039_Stress": {
+    "steps": [
+      {
+        "concurrency": 10,
+        "totalRequests": 240,
+        "successes": 240,
+        "businessRejections": 0,
+        "unexpectedErrors": 0,
+        "unexpectedErrorRatePct": 0,
+        "throughputRps": 30,
+        "avgMs": 356.75,
+        "medianMs": 383.73,
+        "p90Ms": 571,
+        "p95Ms": 671.1
+      },
+      {
+        "concurrency": 25,
+        "totalRequests": 1484,
+        "successes": 772,
+        "businessRejections": 712,
+        "unexpectedErrors": 0,
+        "unexpectedErrorRatePct": 0,
+        "throughputRps": 185.5,
+        "avgMs": 135.87,
+        "medianMs": 97.2,
+        "p90Ms": 157.3,
+        "p95Ms": 263.82
+      },
+      {
+        "concurrency": 50,
+        "totalRequests": 1992,
+        "successes": 996,
+        "businessRejections": 996,
+        "unexpectedErrors": 0,
+        "unexpectedErrorRatePct": 0,
+        "throughputRps": 249,
+        "avgMs": 205.17,
+        "medianMs": 193.82,
+        "p90Ms": 260.42,
+        "p95Ms": 312.66
+      },
+      {
+        "concurrency": 80,
+        "totalRequests": 2334,
+        "successes": 1167,
+        "businessRejections": 1167,
+        "unexpectedErrors": 0,
+        "unexpectedErrorRatePct": 0,
+        "throughputRps": 291.75,
+        "avgMs": 281.74,
+        "medianMs": 281.33,
+        "p90Ms": 328.67,
+        "p95Ms": 376.49
+      }
+    ],
+    "invariantsPass": true
+  },
+  "TC040_Spike": {
+    "preSpike": {
+      "totalRequests": 204,
+      "successes": 204,
+      "businessRejections": 0,
+      "unexpectedErrors": 0,
+      "unexpectedErrorRatePct": 0,
+      "throughputRps": 25.5,
+      "avgMs": 120.48,
+      "medianMs": 119.73,
+      "p90Ms": 207.52,
+      "p95Ms": 223.36
+    },
+    "duringSpike": {
+      "totalRequests": 1354,
+      "successes": 725,
+      "businessRejections": 629,
+      "unexpectedErrors": 0,
+      "unexpectedErrorRatePct": 0,
+      "throughputRps": 169.25,
+      "avgMs": 366.36,
+      "medianMs": 207.41,
+      "p90Ms": 653.4,
+      "p95Ms": 2045.6
+    },
+    "postSpikeRecovery": {
+      "totalRequests": 2634,
+      "successes": 1416,
+      "businessRejections": 1218,
+      "unexpectedErrors": 0,
+      "unexpectedErrorRatePct": 0,
+      "throughputRps": 263.4,
+      "avgMs": 11.4,
+      "medianMs": 10.54,
+      "p90Ms": 14.5,
+      "p95Ms": 16.39
+    },
+    "invariantsPass": true
+  }
+}

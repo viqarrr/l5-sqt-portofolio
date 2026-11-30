@@ -1,0 +1,32 @@
+[
+  {
+    "run": 1,
+    "succ": 1,
+    "err500": 9,
+    "inv": true
+  },
+  {
+    "run": 2,
+    "succ": 1,
+    "err500": 9,
+    "inv": true
+  },
+  {
+    "run": 3,
+    "succ": 1,
+    "err500": 9,
+    "inv": true
+  },
+  {
+    "run": 4,
+    "succ": 1,
+    "err500": 9,
+    "inv": true
+  },
+  {
+    "run": 5,
+    "succ": 1,
+    "err500": 9,
+    "inv": true
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "tcId": "TC-025",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 74.51,
+    "p95Ms": 106.23
+  },
+  {
+    "tcId": "TC-026",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 225.03,
+    "p95Ms": 304.78
+  },
+  {
+    "tcId": "TC-027",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 102.96,
+    "p95Ms": 145.75
+  },
+  {
+    "tcId": "TC-028",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 874.07,
+    "p95Ms": 1297.25
+  },
+  {
+    "tcId": "TC-029",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 472.99,
+    "p95Ms": 566.38
+  },
+  {
+    "tcId": "TC-030",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 57.06,
+    "p95Ms": 84.36
+  },
+  {
+    "tcId": "TC-031",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 105.02,
+    "p95Ms": 195.1
+  },
+  {
+    "tcId": "TC-032",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 1103.17,
+    "p95Ms": 1327.14
+  },
+  {
+    "tcId": "TC-033",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 63.09,
+    "p95Ms": 93.64
+  },
+  {
+    "tcId": "TC-034",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 66.66,
+    "p95Ms": 98.53
+  },
+  {
+    "tcId": "TC-035",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 84.48,
+    "p95Ms": 159.93
+  },
+  {
+    "tcId": "TC-036",
+    "runs": 20,
+    "passedRuns": 20,
+    "status": "Pass",
+    "avgMs": 67.73,
+    "p95Ms": 91.67
+  }
+]
