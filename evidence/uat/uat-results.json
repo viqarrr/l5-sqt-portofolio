@@ -1,0 +1,39 @@
+[
+  {
+    "id": "UAT-001",
+    "role": "Ticket Buyer (Simulated)",
+    "status": "Accepted with observations",
+    "actual": "Welcome, USR-3340D0DC!",
+    "detail": "EVT-001 — Nusa Music FestJakarta Convention Hall | 2026-12-15T19:00:00ZCAT-001 (Regular) — IDR 250.000 | Available: 100 "
+  },
+  {
+    "id": "UAT-002",
+    "role": "Ticket Buyer (Simulated)",
+    "status": "Accepted",
+    "actual": "Tickets: TXN-D44F1094, TXN-C611A58B"
+  },
+  {
+    "id": "UAT-003",
+    "role": "Ticket Buyer (Simulated)",
+    "status": "Accepted",
+    "actual": "CAT-001 (Regular) — IDR 250.000 | Available: 100 / 100 (Reserved: 0, Sold: 0)Reserve"
+  },
+  {
+    "id": "UAT-004",
+    "role": "Ticket Buyer (Simulated)",
+    "status": "Accepted",
+    "actual": "Request failed (402)"
+  },
+  {
+    "id": "UAT-005",
+    "role": "Ticket Buyer (Simulated)",
+    "status": "Accepted with observations",
+    "actual": "Booking=EXPIRED, CAT-004=CAT-004 (Standard) — IDR 300.000 | Available: 5 / 5 (Reserved: 0, Sold: 0)Reserve"
+  },
+  {
+    "id": "UAT-006",
+    "role": "Event Administrator (Simulated)",
+    "status": "Accepted with observations",
+    "actual": "Created event EVT-976933. | Database reset in 52 ms."
+  }
+]
