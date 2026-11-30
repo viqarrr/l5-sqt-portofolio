@@ -1,0 +1,24 @@
+[
+  {
+    "step": "reserve",
+    "status": 201,
+    "body": {
+      "booking_id": "BKG-9c638362-5da5-44d0-897e-95594e4dbe8f",
+      "user_id": "USR-001",
+      "category_id": "CAT-001",
+      "quantity": 2,
+      "total_amount": 500000,
+      "status": "PENDING_PAYMENT",
+      "created_at": "2026-11-25T13:31:20.237Z",
+      "expires_at": "2026-11-25T13:32:20.237Z"
+    }
+  },
+  {
+    "step": "pay wrong amount 250000",
+    "status": 400,
+    "body": {
+      "error": "AMOUNT_MISMATCH",
+      "message": "Payment amount 250000 does not match expected total 500000 (BR-12)."
+    }
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "step": "cancel CONFIRMED",
+    "status": 409,
+    "body": {
+      "error": "INVALID_BOOKING_STATE",
+      "message": "Cannot cancel booking in final status CONFIRMED."
+    }
+  },
+  {
+    "step": "pay CANCELLED",
+    "status": 409,
+    "body": {
+      "error": "INVALID_BOOKING_STATE",
+      "message": "Booking is in final status CANCELLED and cannot be paid."
+    }
+  }
+]

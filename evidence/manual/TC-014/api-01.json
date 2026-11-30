@@ -1,0 +1,33 @@
+[
+  {
+    "step": "reserve",
+    "status": 201,
+    "body": {
+      "booking_id": "BKG-d5ccccb0-e099-4fcb-a7e9-8f14503c67f4",
+      "user_id": "USR-001",
+      "category_id": "CAT-001",
+      "quantity": 1,
+      "total_amount": 250000,
+      "status": "PENDING_PAYMENT",
+      "created_at": "2026-11-25T13:31:20.679Z",
+      "expires_at": "2026-11-25T13:32:20.679Z"
+    }
+  },
+  {
+    "step": "cancel",
+    "status": 200,
+    "body": {
+      "booking_id": "BKG-d5ccccb0-e099-4fcb-a7e9-8f14503c67f4",
+      "status": "CANCELLED",
+      "updated_at": "2026-11-25T13:31:20.733Z"
+    }
+  },
+  {
+    "step": "pay cancelled",
+    "status": 409,
+    "body": {
+      "error": "INVALID_BOOKING_STATE",
+      "message": "Booking is in final status CANCELLED and cannot be paid."
+    }
+  }
+]

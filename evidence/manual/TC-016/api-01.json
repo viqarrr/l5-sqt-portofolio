@@ -1,0 +1,28 @@
+[
+  {
+    "step": "reserve",
+    "status": 201,
+    "body": {
+      "booking_id": "BKG-834d2e97-d1db-48df-b5e7-cba9a18ea525",
+      "user_id": "USR-001",
+      "category_id": "CAT-001",
+      "quantity": 2,
+      "total_amount": 500000,
+      "status": "PENDING_PAYMENT",
+      "created_at": "2026-11-25T13:31:21.680Z",
+      "expires_at": "2026-11-25T13:32:21.680Z"
+    }
+  },
+  {
+    "step": "pay gateway=FAILED",
+    "status": 402,
+    "body": {
+      "payment_id": "PAY-00b336e4-911e-46f0-9213-14c91dd97d3d",
+      "booking_id": "BKG-834d2e97-d1db-48df-b5e7-cba9a18ea525",
+      "amount": 500000,
+      "payment_status": "FAILED",
+      "booking_status": "FAILED",
+      "gateway_ref": "GW-B9E870A6-A19"
+    }
+  }
+]

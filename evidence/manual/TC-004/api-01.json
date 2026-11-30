@@ -1,0 +1,16 @@
+[
+  {
+    "step": "POST /api/bookings qty=4",
+    "status": 201,
+    "body": {
+      "booking_id": "BKG-d67d7626-af46-4234-8760-b9e4915d38b9",
+      "user_id": "USR-002",
+      "category_id": "CAT-001",
+      "quantity": 4,
+      "total_amount": 1000000,
+      "status": "PENDING_PAYMENT",
+      "created_at": "2026-11-25T13:31:15.907Z",
+      "expires_at": "2026-11-25T13:32:15.907Z"
+    }
+  }
+]

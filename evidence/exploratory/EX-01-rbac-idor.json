@@ -1,0 +1,40 @@
+{
+  "regPriv": {
+    "status": 201,
+    "body": {
+      "user": {
+        "user_id": "USR-CB2AEFB7",
+        "username": "ex_user_01",
+        "role": "USER"
+      }
+    }
+  },
+  "regAdminTry": {
+    "status": 403,
+    "body": {
+      "error": "FORBIDDEN",
+      "message": "Admin privileges required."
+    }
+  },
+  "idorGet": {
+    "status": 403,
+    "body": {
+      "error": "FORBIDDEN",
+      "message": "Access denied to booking."
+    }
+  },
+  "idorPay": {
+    "status": 403,
+    "body": {
+      "error": "FORBIDDEN",
+      "message": "You do not have permission to pay for this booking."
+    }
+  },
+  "idorCancel": {
+    "status": 403,
+    "body": {
+      "error": "FORBIDDEN",
+      "message": "You do not have permission to cancel this booking."
+    }
+  }
+}

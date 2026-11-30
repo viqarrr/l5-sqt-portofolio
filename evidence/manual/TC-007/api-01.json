@@ -1,0 +1,26 @@
+[
+  {
+    "step": "qty=-1",
+    "status": 400,
+    "body": {
+      "error": "QUANTITY_OUT_OF_RANGE",
+      "message": "Quantity must be between 1 and 4 tickets per booking (BR-04)."
+    }
+  },
+  {
+    "step": "qty=\"abc\"",
+    "status": 400,
+    "body": {
+      "error": "INVALID_QUANTITY",
+      "message": "Quantity must be an integer between 1 and 4."
+    }
+  },
+  {
+    "step": "qty=empty",
+    "status": 400,
+    "body": {
+      "error": "INVALID_QUANTITY",
+      "message": "Quantity must be an integer between 1 and 4."
+    }
+  }
+]

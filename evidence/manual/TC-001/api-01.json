@@ -1,0 +1,68 @@
+[
+  {
+    "step": "GET /api/events",
+    "status": 200,
+    "body": {
+      "events": [
+        {
+          "event_id": "EVT-001",
+          "name": "Nusa Music Fest",
+          "venue": "Jakarta Convention Hall",
+          "event_date": "2026-12-15T19:00:00Z",
+          "status": "ACTIVE",
+          "categories": [
+            {
+              "category_id": "CAT-001",
+              "event_id": "EVT-001",
+              "name": "Regular",
+              "price": 250000,
+              "total_quantity": 100,
+              "reserved_quantity": 0,
+              "sold_quantity": 0,
+              "available_quantity": 100
+            },
+            {
+              "category_id": "CAT-002",
+              "event_id": "EVT-001",
+              "name": "VIP",
+              "price": 750000,
+              "total_quantity": 10,
+              "reserved_quantity": 0,
+              "sold_quantity": 0,
+              "available_quantity": 10
+            },
+            {
+              "category_id": "CAT-003",
+              "event_id": "EVT-001",
+              "name": "Last-Ticket Test",
+              "price": 500000,
+              "total_quantity": 1,
+              "reserved_quantity": 0,
+              "sold_quantity": 0,
+              "available_quantity": 1
+            }
+          ]
+        },
+        {
+          "event_id": "EVT-002",
+          "name": "Nusa Tech Summit",
+          "venue": "Bandung Innovation Center",
+          "event_date": "2026-12-20T09:00:00Z",
+          "status": "ACTIVE",
+          "categories": [
+            {
+              "category_id": "CAT-004",
+              "event_id": "EVT-002",
+              "name": "Standard",
+              "price": 300000,
+              "total_quantity": 5,
+              "reserved_quantity": 0,
+              "sold_quantity": 0,
+              "available_quantity": 5
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

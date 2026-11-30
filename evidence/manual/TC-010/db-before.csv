@@ -1,0 +1,5 @@
+category_id,total_quantity,reserved_quantity,sold_quantity,available_quantity
+CAT-001,100,0,0,100
+CAT-002,10,0,0,10
+CAT-003,1,1,0,0
+CAT-004,5,0,0,5

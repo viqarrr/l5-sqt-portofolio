@@ -1,0 +1,19 @@
+[
+  {
+    "step": "cancel 1",
+    "status": 200,
+    "body": {
+      "booking_id": "BKG-51c1c1f6-3e29-4c3d-ba2a-36379df68a7d",
+      "status": "CANCELLED",
+      "updated_at": "2026-11-25T13:33:35.606Z"
+    }
+  },
+  {
+    "step": "cancel 2",
+    "status": 409,
+    "body": {
+      "error": "INVALID_BOOKING_STATE",
+      "message": "Cannot cancel booking in final status CANCELLED."
+    }
+  }
+]

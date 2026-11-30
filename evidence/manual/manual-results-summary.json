@@ -1,0 +1,177 @@
+[
+  {
+    "tcId": "TC-001",
+    "status": "Pass",
+    "actual": "HTTP 200, events=2, categories=[CAT-001:100, CAT-002:10, CAT-003:1, CAT-004:5]",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-001/"
+  },
+  {
+    "tcId": "TC-003",
+    "status": "Pass",
+    "actual": "HTTP 201, status=PENDING_PAYMENT, reserved=1, hold=60s",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-003/"
+  },
+  {
+    "tcId": "TC-002",
+    "status": "Pass",
+    "actual": "DB available=99, API available=99",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-002/"
+  },
+  {
+    "tcId": "TC-004",
+    "status": "Pass",
+    "actual": "HTTP 201, reserved=4",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-004/"
+  },
+  {
+    "tcId": "TC-005",
+    "status": "Pass",
+    "actual": "HTTP 400 (QUANTITY_OUT_OF_RANGE), reserved=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-005/"
+  },
+  {
+    "tcId": "TC-006",
+    "status": "Pass",
+    "actual": "HTTP 400 (QUANTITY_OUT_OF_RANGE), reserved=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-006/"
+  },
+  {
+    "tcId": "TC-007",
+    "status": "Pass",
+    "actual": "Statuses=[400, 400, 400], reserved=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-007/"
+  },
+  {
+    "tcId": "TC-008",
+    "status": "Pass",
+    "actual": "Step1=201, Step2=409 (INSUFFICIENT_INVENTORY), reserved=4, avail=1",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-008/"
+  },
+  {
+    "tcId": "TC-009",
+    "status": "Pass",
+    "actual": "HTTP 201, reserved=1, avail=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-009/"
+  },
+  {
+    "tcId": "TC-010",
+    "status": "Pass",
+    "actual": "HTTP 409 (INSUFFICIENT_INVENTORY), reserved=1",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-010/"
+  },
+  {
+    "tcId": "TC-011",
+    "status": "Pass",
+    "actual": "1st=201, 2nd=409 (PENDING_BOOKING_EXISTS), reserved=1",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-011/"
+  },
+  {
+    "tcId": "TC-012",
+    "status": "Pass",
+    "actual": "HTTP 200, booking=CONFIRMED, reserved=0, sold=2, tickets=2",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-012/"
+  },
+  {
+    "tcId": "TC-013",
+    "status": "Pass",
+    "actual": "HTTP 400 (AMOUNT_MISMATCH), booking=PENDING_PAYMENT, tickets=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-013/"
+  },
+  {
+    "tcId": "TC-014",
+    "status": "Pass",
+    "actual": "HTTP 409 (INVALID_BOOKING_STATE), booking=CANCELLED",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-014/"
+  },
+  {
+    "tcId": "TC-015",
+    "status": "Pass",
+    "actual": "HTTP 409 (TICKETS_UNAVAILABLE), db_tickets=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-015/"
+  },
+  {
+    "tcId": "TC-016",
+    "status": "Pass",
+    "actual": "HTTP 402, booking=FAILED, reserved=0, sold=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-016/"
+  },
+  {
+    "tcId": "TC-017",
+    "status": "Pass",
+    "actual": "status=EXPIRED, reserved=0, updated_at=2026-11-25T13:32:24.476Z",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-017/"
+  },
+  {
+    "tcId": "TC-018",
+    "status": "Pass",
+    "actual": "HTTP 200, status=CANCELLED, reserved=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-018/"
+  },
+  {
+    "tcId": "TC-019",
+    "status": "Pass",
+    "actual": "cancel_confirmed=409, pay_cancelled=409",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-019/"
+  },
+  {
+    "tcId": "TC-020",
+    "status": "Pass",
+    "actual": "HTTP 409 (LATE_PAYMENT_EXCEPTION), booking=EXPIRED, exceptions=1, tickets=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-020/"
+  },
+  {
+    "tcId": "TC-021",
+    "status": "Pass",
+    "actual": "cancel1=200, cancel2=409, reserved=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-021/"
+  },
+  {
+    "tcId": "TC-022",
+    "status": "Pass",
+    "actual": "same_id=true, bookings=1, reserved=1",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-022/"
+  },
+  {
+    "tcId": "TC-023",
+    "status": "Pass",
+    "actual": "same_pay=true, payments=1, tickets=1",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-023/"
+  },
+  {
+    "tcId": "TC-024",
+    "status": "Pass",
+    "actual": "HTTP 200, audit_entries=5, final_state_transitions=0",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-024/"
+  },
+  {
+    "tcId": "TC-041",
+    "status": "Pass",
+    "actual": "HTTP 200, duration_ms=146, all_counters_reset=true",
+    "invOk": true,
+    "evidence": "evidence/manual/TC-041/"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "step": "USR-004 qty=4",
+    "status": 201,
+    "body": {
+      "booking_id": "BKG-6a544ee6-643c-4c64-a1aa-3c6142a480cd",
+      "user_id": "USR-004",
+      "category_id": "CAT-004",
+      "quantity": 4,
+      "total_amount": 1200000,
+      "status": "PENDING_PAYMENT",
+      "created_at": "2026-11-25T13:31:17.829Z",
+      "expires_at": "2026-11-25T13:32:17.829Z"
+    }
+  },
+  {
+    "step": "USR-005 qty=2",
+    "status": 409,
+    "body": {
+      "error": "INSUFFICIENT_INVENTORY",
+      "message": "Insufficient inventory available for requested quantity."
+    }
+  }
+]

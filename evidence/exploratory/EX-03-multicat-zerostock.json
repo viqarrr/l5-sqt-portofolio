@@ -1,0 +1,35 @@
+{
+  "zeroEv": {
+    "status": 201,
+    "body": {
+      "event": {
+        "event_id": "EVT-B65AD1",
+        "name": "Sold Out Test",
+        "venue": "Lab",
+        "event_date": "2026-12-31T10:00:00Z",
+        "status": "ACTIVE"
+      }
+    }
+  },
+  "zeroCat": {
+    "status": 201,
+    "body": {
+      "category": {
+        "category_id": "CAT-46AD28",
+        "event_id": "EVT-B65AD1",
+        "name": "Zero Stock",
+        "price": 100000,
+        "total_quantity": 0,
+        "reserved_quantity": 0,
+        "sold_quantity": 0
+      }
+    }
+  },
+  "reserveZero": {
+    "status": 409,
+    "body": {
+      "error": "INSUFFICIENT_INVENTORY",
+      "message": "Insufficient inventory available for requested quantity."
+    }
+  }
+}

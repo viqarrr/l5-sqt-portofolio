@@ -1,0 +1,10 @@
+[
+  {
+    "step": "USR-007 qty=1 CAT-003 (sold out)",
+    "status": 409,
+    "body": {
+      "error": "INSUFFICIENT_INVENTORY",
+      "message": "Insufficient inventory available for requested quantity."
+    }
+  }
+]

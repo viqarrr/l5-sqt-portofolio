@@ -1,0 +1,10 @@
+[
+  {
+    "step": "POST /api/bookings qty=5",
+    "status": 400,
+    "body": {
+      "error": "QUANTITY_OUT_OF_RANGE",
+      "message": "Quantity must be between 1 and 4 tickets per booking (BR-04)."
+    }
+  }
+]

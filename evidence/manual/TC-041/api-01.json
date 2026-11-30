@@ -1,0 +1,10 @@
+[
+  {
+    "step": "POST /api/admin/reset-seed",
+    "status": 200,
+    "body": {
+      "status": "RESET_COMPLETE",
+      "duration_ms": 146
+    }
+  }
+]

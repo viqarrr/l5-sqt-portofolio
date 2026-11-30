@@ -1,0 +1,40 @@
+[
+  {
+    "step": "pay 1",
+    "status": 200,
+    "body": {
+      "payment_id": "PAY-96c674f9-bded-425f-969a-51b93052baa1",
+      "booking_id": "BKG-57098a71-52d7-44a9-a52e-d7d48d8df3c9",
+      "amount": 250000,
+      "payment_status": "SUCCESS",
+      "booking_status": "CONFIRMED",
+      "gateway_ref": "GW-56C631BD-B55",
+      "tickets": [
+        {
+          "ticket_id": "TKT-f3bfe7c0-741a-4365-9962-3a503153c0a4",
+          "ticket_code": "TXN-43A93E5B",
+          "issued_at": "2026-11-25T13:33:36.792Z"
+        }
+      ]
+    }
+  },
+  {
+    "step": "pay 2 replay",
+    "status": 200,
+    "body": {
+      "payment_id": "PAY-96c674f9-bded-425f-969a-51b93052baa1",
+      "booking_id": "BKG-57098a71-52d7-44a9-a52e-d7d48d8df3c9",
+      "amount": 250000,
+      "payment_status": "SUCCESS",
+      "booking_status": "CONFIRMED",
+      "gateway_ref": "GW-56C631BD-B55",
+      "tickets": [
+        {
+          "ticket_id": "TKT-f3bfe7c0-741a-4365-9962-3a503153c0a4",
+          "ticket_code": "TXN-43A93E5B",
+          "issued_at": "2026-11-25T13:33:36.792Z"
+        }
+      ]
+    }
+  }
+]

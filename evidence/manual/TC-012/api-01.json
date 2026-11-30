@@ -1,0 +1,40 @@
+[
+  {
+    "step": "reserve",
+    "status": 201,
+    "body": {
+      "booking_id": "BKG-775d8d14-666b-40cc-8c6d-9836a310b789",
+      "user_id": "USR-001",
+      "category_id": "CAT-001",
+      "quantity": 2,
+      "total_amount": 500000,
+      "status": "PENDING_PAYMENT",
+      "created_at": "2026-11-25T13:31:19.517Z",
+      "expires_at": "2026-11-25T13:32:19.517Z"
+    }
+  },
+  {
+    "step": "pay",
+    "status": 200,
+    "body": {
+      "payment_id": "PAY-0556a5cb-b873-4ca8-ad1b-06b951adaeb5",
+      "booking_id": "BKG-775d8d14-666b-40cc-8c6d-9836a310b789",
+      "amount": 500000,
+      "payment_status": "SUCCESS",
+      "booking_status": "CONFIRMED",
+      "gateway_ref": "GW-272CB976-BF8",
+      "tickets": [
+        {
+          "ticket_id": "TKT-e005210b-533e-496b-9ed0-6c24973f32f8",
+          "ticket_code": "TXN-0C8033B1",
+          "issued_at": "2026-11-25T13:31:19.583Z"
+        },
+        {
+          "ticket_id": "TKT-89e01dd6-c0c2-4c50-bf3f-1c23ddaeaf88",
+          "ticket_code": "TXN-5582C351",
+          "issued_at": "2026-11-25T13:31:19.583Z"
+        }
+      ]
+    }
+  }
+]
