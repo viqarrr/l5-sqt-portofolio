@@ -1,0 +1,6 @@
+node_modules/
+app/data/*.db*
+app/logs/*.log
+tests/automation/test-results/
+.DS_Store
+Thumbs.db
