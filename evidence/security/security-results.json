@@ -1,0 +1,332 @@
+[
+  {
+    "id": "SEC-001",
+    "pass": true,
+    "actual": "noAuth=401, forgedJwt=401",
+    "evidence": {
+      "noAuth": {
+        "status": 401,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "76",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"4c-Uit8T2U7b5XojvzpqPltnGL5MRA\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "UNAUTHORIZED",
+          "message": "Missing or invalid authorization token."
+        }
+      },
+      "badJwt": {
+        "status": 401,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "62",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"3e-oCSntZrYBMdHo/o07Cmhw+tA8zA\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "UNAUTHORIZED",
+          "message": "Invalid or expired token."
+        }
+      }
+    }
+  },
+  {
+    "id": "SEC-002",
+    "pass": true,
+    "actual": "registered_role=USER, admin_endpoint=403",
+    "evidence": {
+      "reg": {
+        "status": 201,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "76",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"4c-+Jhssnx+6bEQ0tIj4Rm0SnIfmKs\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "user": {
+            "user_id": "USR-C89C2209",
+            "username": "sec_test_user",
+            "role": "USER"
+          }
+        }
+      },
+      "admTry": {
+        "status": 403,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "60",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"3c-C29YHsW3QLJLjxTs86UqtXwdfaA\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "FORBIDDEN",
+          "message": "Admin privileges required."
+        }
+      }
+    }
+  },
+  {
+    "id": "SEC-003",
+    "pass": true,
+    "actual": "GET=403, PAY=403, CANCEL=403, TICKETS=403",
+    "evidence": {
+      "idorGet": {
+        "status": 403,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "59",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"3b-ztOFTXCA0ewNcMyf9ZSnFXS6qOY\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "FORBIDDEN",
+          "message": "Access denied to booking."
+        }
+      },
+      "idorPay": {
+        "status": 403,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "85",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"55-fyy7Ytg+bEwRuiVBfZuIbB/WSTk\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "FORBIDDEN",
+          "message": "You do not have permission to pay for this booking."
+        }
+      },
+      "idorCancel": {
+        "status": 403,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "84",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"54-+AOA7Rbxyz/tyfxZBUFLP3w8pUU\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "FORBIDDEN",
+          "message": "You do not have permission to cancel this booking."
+        }
+      },
+      "idorTickets": {
+        "status": 403,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "59",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"3b-ztOFTXCA0ewNcMyf9ZSnFXS6qOY\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "FORBIDDEN",
+          "message": "Access denied to booking."
+        }
+      }
+    }
+  },
+  {
+    "id": "SEC-004",
+    "pass": true,
+    "actual": "reset=403, config=403, audit=403",
+    "evidence": {
+      "vReset": {
+        "status": 403,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "60",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"3c-C29YHsW3QLJLjxTs86UqtXwdfaA\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "FORBIDDEN",
+          "message": "Admin privileges required."
+        }
+      },
+      "vCfg": {
+        "status": 403,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "60",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"3c-C29YHsW3QLJLjxTs86UqtXwdfaA\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "FORBIDDEN",
+          "message": "Admin privileges required."
+        }
+      },
+      "vAudit": {
+        "status": 403,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "60",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"3c-C29YHsW3QLJLjxTs86UqtXwdfaA\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "FORBIDDEN",
+          "message": "Admin privileges required."
+        }
+      }
+    }
+  },
+  {
+    "id": "SEC-005",
+    "pass": true,
+    "actual": "amount_0=400, amount_-100=400, amount_1=400",
+    "evidence": {
+      "p0": {
+        "status": 400,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "81",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"51-9aJoc4eRTz25VmSIGmR1HbuvpO0\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "INVALID_AMOUNT",
+          "message": "Valid positive payment amount is required."
+        }
+      },
+      "pNeg": {
+        "status": 400,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "81",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"51-9aJoc4eRTz25VmSIGmR1HbuvpO0\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "INVALID_AMOUNT",
+          "message": "Valid positive payment amount is required."
+        }
+      },
+      "p1": {
+        "status": 400,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "102",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"66-JZd+ViBwarm+TTo7if9UcULjTd4\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "AMOUNT_MISMATCH",
+          "message": "Payment amount 1 does not match expected total 250000 (BR-12)."
+        }
+      }
+    }
+  },
+  {
+    "id": "SEC-006",
+    "pass": true,
+    "actual": "sqli_login=401, sqli_event=404",
+    "evidence": {
+      "sqliLogin": {
+        "status": 401,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "73",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"49-lZadBb5E0k0IuQ1OcS2y6gzvhwo\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "INVALID_CREDENTIALS",
+          "message": "Invalid username or password."
+        }
+      },
+      "sqliEvent": {
+        "status": 404,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "56",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"38-+4+GfcM9YjfJ8b550ERbXHae3tg\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "error": "EVENT_NOT_FOUND",
+          "message": "Event not found."
+        }
+      }
+    }
+  },
+  {
+    "id": "SEC-007",
+    "pass": true,
+    "actual": "event_created=201, frontend_uses_innerHTML=false (uses textContent)",
+    "evidence": {
+      "xssEv": {
+        "status": 201,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "139",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+          "etag": "W/\"8b-A2iJoFCP5hGJLFj3BFXEWHQ1kF8\"",
+          "keep-alive": "timeout=5"
+        },
+        "body": {
+          "event": {
+            "event_id": "EVT-0B58CB",
+            "name": "<script>alert(1)</script>",
+            "venue": "Test",
+            "event_date": "2026-12-31T00:00:00Z",
+            "status": "ACTIVE"
+          }
+        }
+      },
+      "usesInnerHtml": false
+    }
+  },
+  {
+    "id": "SEC-008",
+    "pass": false,
+    "actual": "badJson=400, bigBody=413, stackLeak=true, x-powered-by=null, CSP=null, XCTO=null",
+    "evidence": {
+      "badJson": 400,
+      "bigBody": 413,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "113",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Wed, 25 Nov 2026 13:37:30 GMT",
+        "etag": "W/\"71-AibDzrIW+iN7KRN8uVo51nimuGk\"",
+        "keep-alive": "timeout=5"
+      }
+    }
+  }
+]
