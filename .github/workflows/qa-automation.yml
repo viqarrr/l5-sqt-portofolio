@@ -1,0 +1,57 @@
+name: TixNusa QA Automation
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  qa-checks:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Install SUT dependencies
+        working-directory: app
+        run: npm ci
+
+      - name: Static Analysis (ESLint + Security)
+        working-directory: app
+        run: npm run lint
+
+      - name: Reset DB & Verify SQL Invariants
+        working-directory: app
+        run: |
+          npm run reset-db
+          npm run verify-invariants
+
+      - name: Install Automation Dependencies
+        working-directory: tests/automation
+        run: npm ci
+
+      - name: Start SUT & Run API + Playwright E2E Tests
+        shell: pwsh
+        run: |
+          $proc = Start-Process -FilePath "node" -ArgumentList "src/server.js" -WorkingDirectory "app" -PassThru
+          Start-Sleep -Seconds 3
+          try {
+            node --test tests/automation/api/api.spec.js
+            Push-Location tests/automation
+            npx playwright test
+            Pop-Location
+          } finally {
+            Stop-Process -Id $proc.Id -Force -ErrorAction SilentlyContinue
+          }
+
+      - name: Upload Automation Evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: automation-evidence
+          path: evidence/automation/
