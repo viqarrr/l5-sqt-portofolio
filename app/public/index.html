@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TixNusa — Online Ticket Booking (SUT)</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>TixNusa</h1>
+      <span class="badge">QA Test Environment</span>
+    </div>
+    <div id="auth-status" data-testid="auth-status">Not logged in</div>
+  </header>
+
+  <main>
+    <section id="message-banner" data-testid="message-banner" class="banner hidden"></section>
+
+    <section id="auth-section" class="card">
+      <h2>Account</h2>
+      <div id="login-forms" class="grid-2">
+        <form id="login-form" data-testid="login-form">
+          <h3>Login</h3>
+          <label>Username <input type="text" id="login-username" data-testid="login-username" placeholder="usr-001 or admin" required /></label>
+          <label>Password <input type="password" id="login-password" data-testid="login-password" placeholder="Password" required /></label>
+          <button type="submit" data-testid="login-submit">Login</button>
+        </form>
+        <form id="register-form" data-testid="register-form">
+          <h3>Register</h3>
+          <label>Username <input type="text" id="reg-username" data-testid="reg-username" placeholder="new_user" required /></label>
+          <label>Password <input type="password" id="reg-password" data-testid="reg-password" placeholder="Min 8 chars" required /></label>
+          <button type="submit" data-testid="register-submit">Register</button>
+        </form>
+      </div>
+      <div id="logged-in-bar" class="hidden">
+        <span id="user-greeting" data-testid="user-greeting"></span>
+        <button type="button" id="logout-btn" data-testid="logout-btn">Logout</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row-between">
+        <h2>Events &amp; Ticket Categories</h2>
+        <button type="button" id="refresh-events-btn" data-testid="refresh-events-btn">Refresh Catalog</button>
+      </div>
+      <div id="events-list" data-testid="events-list"></div>
+    </section>
+
+    <section id="bookings-section" class="card hidden">
+      <div class="row-between">
+        <h2>My Bookings</h2>
+        <button type="button" id="refresh-bookings-btn" data-testid="refresh-bookings-btn">Refresh Bookings</button>
+      </div>
+      <div id="bookings-list" data-testid="bookings-list"></div>
+    </section>
+
+    <section id="admin-section" class="card hidden">
+      <h2>Admin &amp; Test Control Panel</h2>
+      <div class="grid-2">
+        <div>
+          <h3>Test Environment Controls</h3>
+          <button type="button" id="admin-reset-btn" data-testid="admin-reset-btn">Reset Database to Seed</button>
+          <form id="gateway-form" data-testid="gateway-form" class="mt-1">
+            <label>Mock Gateway Outcome
+              <select id="gw-outcome" data-testid="gw-outcome">
+                <option value="SUCCESS">SUCCESS</option>
+                <option value="FAILED">FAILED</option>
+              </select>
+            </label>
+            <label>Gateway Delay (ms)
+              <input type="number" id="gw-delay" data-testid="gw-delay" value="0" min="0" max="120000" />
+            </label>
+            <button type="submit" data-testid="gw-save-btn">Update Mock Gateway</button>
+          </form>
+        </div>
+        <div>
+          <h3>Create Event</h3>
+          <form id="create-event-form" data-testid="create-event-form">
+            <label>Event Name <input type="text" id="ev-name" data-testid="ev-name" required /></label>
+            <label>Venue <input type="text" id="ev-venue" data-testid="ev-venue" required /></label>
+            <label>Date (ISO) <input type="text" id="ev-date" data-testid="ev-date" value="2026-12-30T19:00:00Z" required /></label>
+            <button type="submit" data-testid="create-event-submit">Create Event</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

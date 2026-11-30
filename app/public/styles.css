@@ -1,0 +1,87 @@
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  margin: 0;
+  background: #f5f7fa;
+  color: #1e293b;
+}
+header {
+  background: #0f172a;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brand { display: flex; align-items: center; gap: 0.75rem; }
+.brand h1 { margin: 0; font-size: 1.4rem; }
+.badge {
+  background: #334155;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+main { max-width: 1000px; margin: 1.5rem auto; padding: 0 1rem; }
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.row-between { display: flex; justify-content: space-between; align-items: center; }
+.hidden { display: none !important; }
+.mt-1 { margin-top: 1rem; }
+label { display: block; margin-bottom: 0.6rem; font-size: 0.9rem; }
+input, select {
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  margin-top: 0.25rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+button:hover { background: #1d4ed8; }
+button.secondary { background: #475569; }
+button.danger { background: #dc2626; }
+.banner {
+  padding: 0.85rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+.banner.info { background: #dbeafe; color: #1e40af; }
+.banner.error { background: #fee2e2; color: #991b1b; }
+.event-box, .booking-box {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-top: 0.75rem;
+}
+.cat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-top: 1px solid #f1f5f9;
+  gap: 1rem;
+}
+.cat-actions { display: flex; gap: 0.5rem; align-items: center; }
+.cat-actions input { width: 64px; margin-top: 0; }
+.status-pill {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #e2e8f0;
+}

@@ -1,0 +1,20 @@
+{
+  "name": "tixnusa-sut",
+  "version": "1.0.0",
+  "description": "TixNusa Online Ticket Booking System Under Test (SUT) for QA Portfolio",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "reset-db": "node scripts/reset-db.js",
+    "verify-invariants": "node scripts/verify-invariants.js",
+    "lint": "npx eslint src public/app.js scripts"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.18.0",
+    "eslint-plugin-security": "^3.0.1"
+  }
+}

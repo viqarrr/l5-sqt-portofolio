@@ -1,0 +1,12 @@
+﻿Date: 2026-11-25
+OS: Microsoft Windows 11 Pro
+CPU: Intel(R) Core(TM) i3-6006U CPU @ 2.00GHz
+RAM_GB: 7.9
+Node: v24.15.0
+Java: openjdk version "1.8.0_302"
+Python: Python 3.11.9
+Build: tixnusa-sut@1.0.0 (uncommitted-local)
+Target: http://127.0.0.1:3000
+HOLD_DURATION_SECONDS: 60
+EXPIRY_POLL_SECONDS: 5
+CONCURRENCY_MODE: safe
